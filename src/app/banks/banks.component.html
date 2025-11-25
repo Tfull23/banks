@@ -1,6 +1,6 @@
-<h1>{{title}}</h1>
+
 <ul class="banks">
-  <li *ngFor="let bank of banks"
+  <li *ngFor="let bank of bank"
    [class.selected]="bank === selectedBank"
    (click)="onSelect(bank)">
    <span class="badge">{{bank.id}}</span> {{bank.name}}
